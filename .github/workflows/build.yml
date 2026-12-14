@@ -1,4 +1,5 @@
 name: Build ERPNext + Webshop image
+# gida_withor: 4f87336 (NULL düzeltmesi)
 
 on:
   workflow_dispatch:
