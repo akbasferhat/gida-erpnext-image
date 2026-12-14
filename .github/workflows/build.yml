@@ -1,5 +1,5 @@
 name: Build ERPNext + Webshop image
-# gida_withor: c733f3b (Araç Haritası sayfası)
+# gida_withor: c733f3b (Araç Haritası sayfası, tekrar)
 
 on:
   workflow_dispatch:
