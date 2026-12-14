@@ -1,5 +1,5 @@
 name: Build ERPNext + Webshop image
-# gida_withor: portal ekler + mesajlaşma
+# gida_withor: portal js düzeltmesi
 
 on:
   workflow_dispatch:
