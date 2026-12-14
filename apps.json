@@ -1,5 +1,5 @@
 [
   {"url": "https://github.com/frappe/payments", "branch": "v16.0.2"},
   {"url": "https://github.com/frappe/erpnext", "branch": "v16.63.0"},
-  {"url": "https://github.com/frappe/webshop", "branch": "develop"}
+  {"url": "https://github.com/akbasferhat/webshop", "branch": "gida-v16"}
 ]
