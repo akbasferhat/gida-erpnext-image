@@ -1,5 +1,5 @@
 name: Build ERPNext + Webshop image
-# gida_withor: pin etiketi düzeltmesi
+# gida_withor: Operasyon kutucuğu
 
 on:
   workflow_dispatch:
