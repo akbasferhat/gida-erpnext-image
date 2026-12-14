@@ -1,5 +1,5 @@
 name: Build ERPNext + Webshop image
-# gida_withor: c733f3b (Araç Haritası sayfası, tekrar)
+# gida_withor: pin etiketi düzeltmesi
 
 on:
   workflow_dispatch:
